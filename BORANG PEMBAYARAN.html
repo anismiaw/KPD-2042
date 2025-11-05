@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Borang Contoh</title>
+</head>
+
+<body>
+
+    <h2>Borang Pembayaran</h2>
+    <p>Sila isi setiap yang dibawah**</p>
+    <h2>Maklumat Pelanggan</h2>
+<center>
+    <form action="document" method="post">
+    	 <style>
+    .kotak-gelaran {
+        border: 1px solid #000;
+        width: 150px;
+        padding: 8px;
+        margin-bottom: 17px;
+    }
+</style>
+
+
+<div class="kotak-gelaran">
+    <strong>Gelaran</strong><br>
+    <input type="radio" name="gelaran" value="Encik"> Encik<br>
+    <input type="radio" name="gelaran" value="Puan"> Puan
+</div>
+
+
+        <label>Nama: **
+        <input type="**" name="Nama"><br><br></label>
+
+        
+        <label>Email: **
+        <input type="**" name="Email"><br><br></label>
+         <label>Password: **
+        <input type="**" name="Password"><br><br></label>
+    </center>
+    <h2>Maklumat Pembayaran</h2>
+    <center>
+    	
+    	<label for="Pembayaran"> Jenis Pembayaran:**</label>
+    	<select name="Pembayaran" id="Pembayaran">
+    		<option value="">Sila Pilih</option>
+    		<option value="Kad debit">Kad debit</option>
+    		<option value="e-wallet">e-wallet</option>
+    		<option value="online">online</option>
+    	</select><br><br>
+
+    		<label>Nombor kad: **
+        <input type="**" name="Nombor"><br><br></label>
+
+        <label>Tarik tamat: **
+        <input value="dd/mm/yyyy"><br><br></label>
+
+
+
+        <input type="submit" value="Hantar">
+        <input type="reset" value="Reset">
+    </form>
+</center>
+
+</body>
+</html>

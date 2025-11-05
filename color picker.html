@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Borang Contoh</title>
+</head>
+<body>
+
+    <h2>Borang Maklumat Pelajar</h2>
+
+    <form action="proses.php" method="post">
+        <label>Nama:</label><br>
+        <input type="text" name="nama"><br><br>
+        <style>
+    .kotak-gelaran {
+        border: 1px solid #000;
+        width: 200px;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+</style>
+
+<div class="kotak-gelaran">
+    <strong>Gelaran</strong><br>
+    <input type="radio" name="gelaran" value="Encik"> Encik<br>
+    <input type="radio" name="gelaran" value="Puan"> Puan
+</div>
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarikh dalam Kotak Input</title>
+    <script>
+        function setDate() {
+            // Dapatkan tarikh semasa
+            const currentDate = new Date();
+
+            // Format tarikh kepada 'YYYY-MM-DD' untuk input
+            const formattedDate = currentDate.toISOString().split('T')[0];
+
+            // Set tarikh dalam kotak input
+            document.getElementById("dateInput").value = formattedDate;
+        }
+
+        window.onload = setDate; // Panggil fungsi bila halaman dimuatkan
+    </script>
+</head>
+<body>
+    <h1>Masukkan Tarikh, Hari dan Tahun:</h1>
+
+    <label for="dateInput">Tarikh (Hari-Bulan-Tahun):</label>
+    <input type="date" id="dateInput">
+</body>
+</html>
+
+
+        <label>Emel:</label><br>
+        <input type="email" name="emel"><br><br>
+
+        <label>Jantina:</label><br>
+        <input type="radio" name="jantina" value="Lelaki"> Lelaki<br>
+        <input type="radio" name="jantina" value="Perempuan"> Perempuan<br><br>
+
+        <label>Mesej:</label><br>
+        <textarea name="mesej" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Hantar">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
